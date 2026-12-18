@@ -1,0 +1,9 @@
+{
+    "name": "taskflow",
+    "version": "1.0.0",
+    "description": "Task management web application",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js"
+    }
+}
